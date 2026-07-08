@@ -59,7 +59,7 @@ Status aceitos:
 - `FAIL`
 - `PENDING`
 
-## Exercícios sugeridos para a aula
+## Exercícios sugeridos para a aula (Abrir o DevTools do navegador e observar as requisições HTTP)
 
 1. Acessar o front-end e verificar se os dados iniciais são carregados da API.
 2. Criar um novo resultado de teste e observar o status `201 Created`.
@@ -67,7 +67,6 @@ Status aceitos:
 4. Repetir o mesmo serial e estação para observar o erro `409 Conflict`.
 5. Alterar o status de um registro e observar a chamada `PUT`.
 6. Excluir um registro e observar a chamada `DELETE` com status `204 No Content`.
-7. Abrir o DevTools do navegador e observar as requisições HTTP.
 
 ## Observação sobre CORS
 
